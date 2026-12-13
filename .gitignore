@@ -1,0 +1,24 @@
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+
+# Model weights, caches, and archives
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+*.tar
+*.zip
+
+# Competition data & generated submissions
+data/
+outputs/
+hotosm_outputs/
+submission*.csv
+pseudo_test.csv
+*.png
+!assets/*.png
